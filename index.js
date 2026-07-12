@@ -16,7 +16,7 @@ app.get('/', (req, res) => {
     })
 })
 
-app.use('/estudiantes', estudiantesRoutes)
+app.use('/api/estudiantes', estudiantesRoutes)
 
 app.listen(PORT, () => {
     console.log("Servidor corriendo en http://localhost:3000/")
